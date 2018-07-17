@@ -85,7 +85,7 @@ Le panneau d’édition de la relation nous permet de voir la liste des chemins 
 S’il était nécessaire d’ajouter une zone d’exclusion (ie. un trou dans le polygone), nous ajouterions à cette liste de membres les chemins intérieurs avec le rôle=inner.
 
 **Figure 5: Édition de relation de limite administrative**
-![Repère : Polygone clos ou ouvert]([https://github.com/pierzen/Tutoriels-OSM/blob/master/JOSM-Edition-relation-repere-polygone-clos.png](Repères Polygone clos-ouvert))
+![Repère : Polygone clos ou ouvert](https://github.com/pierzen/Tutoriels-OSM/blob/master/JOSM-Edition-relation-repere-polygone-clos.png)
 
 ## Édition / correction des relations de limites administratives
 
@@ -100,20 +100,20 @@ Lors de l’édition, diverses actions sont réalisées telles couper, coller, c
 
 | **Base OpenStreetMap, Relation, Quartier Mission (admin_level=10)**    |
 | :---------------------------------------------------------------------------- | 
-| <relation id="8432841" visible="true" version="1" changeset="60474930" timestamp="2018-07-06T18:47:14Z" user="PierZen" uid="226516">
-| <member type="way" ref="605700586" role="outer"/> |
-| <member type="way" ref="605700594" role="outer"/> |
-| <member type="way" ref="605700629" role="outer"/> |
-| <member type="way" ref="605700603" role="outer"/> |
-| <member type="way" ref="605700578" role="outer"/> |
-| <member type="way" ref="605700639" role="outer"/> |
-| <member type="way" ref="605700635" role="outer"/> |
-| <member type="way" ref="605700582" role="outer"/> |
-| <member type="way" ref="605700584" role="outer"/> |
-| <tag k="admin_level" v="10"/> |
-| <tag k="boundary" v="administrative"/> |
-| <tag k="name" v="Mission"/><tag k="type" v="boundary"/> |
-| </relation> |
+| &lt;relation id="8432841" visible="true" version="1" changeset="60474930" timestamp="2018-07-06T18:47:14Z" user="PierZen" uid="226516"&gt;
+| &lt;member type="way" ref="605700586" role="outer"/&gt; |
+| &lt;member type="way" ref="605700594" role="outer"/&gt; |
+| &lt;member type="way" ref="605700629" role="outer"/&gt; |
+| &lt;member type="way" ref="605700603" role="outer"/&gt; |
+| &lt;member type="way" ref="605700578" role="outer"/&gt; |
+| &lt;member type="way" ref="605700639" role="outer"/&gt; |
+| &lt;member type="way" ref="605700635" role="outer"/&gt; |
+| &lt;member type="way" ref="605700582" role="outer"/&gt; |
+| &lt;member type="way" ref="605700584" role="outer"/&gt; |
+| &lt;tag k="admin_level" v="10"/&gt; |
+| &lt;tag k="boundary" v="administrative"/&gt; |
+| &lt;tag k="name" v="Mission"/><tag k="type" v="boundary"/&gt; |
+| &lt;/relation&gt; |
 
 Pierre Béland
 Juillet 2018
