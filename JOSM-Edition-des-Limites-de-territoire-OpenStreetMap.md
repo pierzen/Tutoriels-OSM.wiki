@@ -1,5 +1,3 @@
-# JOSM Edition Limites de territoire OpenStreetMap
-
 Ce tutoriel s’adresse aux contributeurs OSM expérimentés.  Nous allons y décrire les polygones de territoire dans OSM, l’utilisation de collections de données appellées Relations dans OSM pour regrouper différents éléments servant à définir des objets complexes et les différentes étapes d’édition / création de relations de type «boundary» à l’aide du logiciel d’étition JOSM. Ce document a ét réalisé en juillet 2018 dans le cadre du projet OpenCities à Kinshasa. Les niveaux hiérarchiques peuvent varier d’un pays à l’autre. Cependant, la démarche à suivre demeure la même quel que soit le pays. 
 
 Nous allons éditer à l’aide du logiciel d’édition JOSM. On peut travailler à partir de données d’import ou de données déja présentes dans la base OSM. A titre de démonstration, nous allons utiliser les données des relations de la commune de Kisenso et ses quartiers.
@@ -10,6 +8,7 @@ Les polygones de limites administratives dans OpenStreetMap  décrivent les cont
 
 Dans OSM, le type d’objet relation est utilisé pour créer des collections d’objets regroupant des données plus ou moins complexes. Les relations type=boundary servent à délimiter ces territoires.
  L’ajout de clés OSM spécifiques aux limites administratives permet également de hiérarchiser les différentes limites administratives (ie. pays, province, commune, etc.).  La page wiki OSM [boundary=administrative](https://wiki.openstreetmap.org/wiki/Tag:boundary=administrative) décrit cette hiérarchie et répertorie les codes de niveaux administratifs utilisés dans les différents pays. Le tableau 1 présente un exemple de hiérarchie des territoires en RDC.
+|
 
 **Tableau 1 : Hiérarchie des limites administratives dans OSM**
 
@@ -33,7 +32,7 @@ Deux options existent pour définir ce territoire. Nous allons les présenter to
 
 La première solution est plus simple à définir mais plus périlleuse lors de l’exécution. Il peut y avoir utilisation excessive de la mémoire amenant parfois un plantage du système. À expérimenter donc avec prudence.
 
-| **Solution 1 – geocodeArea – Définition de zone géographique dans Overpass**    |
+| **Solution 1 – geocodeArea:nom – Définition de zone géographique dans Overpass**    |
 | :---------------------------------------------------------------------------- | 
 |  Instructions avec paramètre {{geocodeArea:Territoire}} |                                                                                                    
 | [out:xml][timeout:60]; |
@@ -43,7 +42,7 @@ La première solution est plus simple à définir mais plus périlleuse lors de 
 
 La deuxième solution nécessite de calculer le geocode à l’aide du id de la relation plus le nombre 3600000000. À titre d’exemple,  recherchons Kinshasa dans OSM et sélectionnons *Limite administrative Kisenso, Kinshasa, RD Congo*.  La relation est alors affichée avec le id OSM, soit dans ce cas-ci id=389536. 
 
-| **Solution 2 – (area:Geocode) - Définition de zone géographique dans Overpass**    |
+| **Solution 2 – (area:noGeocode) - Définition de zone géographique dans Overpass**    |
 | :---------------------------------------------------------------------------- | 
 | Calcul du Geocode-overpass en  additionnant les deux nombres |
 |    3600000000 |
@@ -58,7 +57,6 @@ Obtention des limites de territoires
 ## Édition des limites territoriales à l’aide de l’éditeur JOSM
 
 Pour définir une nouvelle relation de limite administrative, notre objectif est de sélectionner et y ajouter tous les chemins qui forment le contour externe du polygone. Il est aussi possible de créer un trou au milieu de ce polygone pour une zone à exclure du territoire.  Il faut ensuite y ajouter les différentes clés OSM qui décrivent les caractéristiques de ce territoire. 
-
 
 **Figure 2 : Ajout du style Admin Boundaries **
 ![Style Admin-Boundaries](https://github.com/pierzen/Tutoriels-OSM/blob/master/JOSM-ajout-style-Admin-Boundaries.png)
