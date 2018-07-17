@@ -76,7 +76,7 @@ Un polygone est un chemin fermé, dont le premier et le dernier point sont conne
 ## JOSM - Création de relation de limite administrative 
 
 **Figure 4 : Création de multipolygone**
-https://github.com/pierzen/Tutoriels-OSM/blob/master/JOSM-créer-multipolygone.png
+![Créer un multipolygone](https://github.com/pierzen/Tutoriels-OSM/blob/master/JOSM-créer-multipolygone.png)
 
 Nous sélectionnons successivement les chemins qui tracent le contour externe du polygone. Sur la barre de menu du haut, nous sélectionnons Outils / Créer un multipolygone (Touche de raccourci Ctrl+B). Dans le panneau Attributs / Membres à droite, nous voyons apparaitre la référence au multipolygone. Nous cliquons sur cette référence et sélectionnons le bouton Modifier en dessous pour accéder au panneau de la modification de la relation.
 
@@ -85,7 +85,7 @@ Le panneau d’édition de la relation nous permet de voir la liste des chemins 
 S’il était nécessaire d’ajouter une zone d’exclusion (ie. un trou dans le polygone), nous ajouterions à cette liste de membres les chemins intérieurs avec le rôle=inner.
 
 **Figure 5: Édition de relation de limite administrative**
-[https://github.com/pierzen/Tutoriels-OSM/blob/master/JOSM-Edition-relation-repere-polygone-clos.png](Repères Polygone clos-ouvert)
+![Repère : Polygone clos ou ouvert]([https://github.com/pierzen/Tutoriels-OSM/blob/master/JOSM-Edition-relation-repere-polygone-clos.png](Repères Polygone clos-ouvert))
 
 ## Édition / correction des relations de limites administratives
 
@@ -99,7 +99,7 @@ Lorsque le polygone est ouvert, le style colorie les chemins avec des lignes hac
 Lors de l’édition, diverses actions sont réalisées telles couper, coller, coller divers segments. Il peut nous arriver de briser le polygone d’une relation existante, le laisser ouvert. Dans de tels cas, le style nous permet comme ci-haut de détecter le problème.  De même, le panneau d’édition nous signale lors de l’édition de la relation que le polygone n’est pas clos. La section du bas de la figure 5 illustre comment apparait l’indicateur dans un tel cas avec une simple ligne et des repères rouges là où les chemins ne sont pas connectés.  Si cet indicateur persiste après avoir corrigé le problème, nous sélectionnon s la liste des membres à trier et cliquons à gauche sur le bouton Trier les membres. Si le problème persiste encore, on s’assure de ne pas avoir de doubons de chemins, sinon de doublons de nodes. Dans ce cas-ci, à chaque jonction entre deux chemins que nous n’avons pas de doublons de nodes. Pour joindre les deux noeuds, nous cliquons sur Ctrl-M et on vérifie à nouveau si le problème est réglé.
 
 | **Base OpenStreetMap, Relation, Quartier Mission (admin_level=10)**    |
-| 👍 ---------------------------------------------------------------------------- | 
+| :---------------------------------------------------------------------------- | 
 | <relation id="8432841" visible="true" version="1" changeset="60474930" timestamp="2018-07-06T18:47:14Z" user="PierZen" uid="226516">
 | <member type="way" ref="605700586" role="outer"/> |
 | <member type="way" ref="605700594" role="outer"/> |
