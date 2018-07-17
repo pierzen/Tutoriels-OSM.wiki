@@ -18,7 +18,8 @@ Dans OSM, le type d’objet relation est utilisé pour créer des collections d�
 | Ville / Province ? |  4 | Kinshasa | 
 | Commune  |  7 | Kisenso | 
 | Quartier  | 10  | Mission | 
-Requête Overpass – Extraire les données de territoire existantes
+
+## Requête Overpass – Extraire les données de territoire existantes
 
 **Figure 1: Limites administratives, **
 **Commune de Kisenso et de ses quartiers**
@@ -43,7 +44,7 @@ La première solution est plus simple à définir mais plus périlleuse lors de 
 La deuxième solution nécessite de calculer le geocode à l’aide du id de la relation plus le nombre 3600000000. À titre d’exemple,  recherchons Kinshasa dans OSM et sélectionnons *Limite administrative Kisenso, Kinshasa, RD Congo*.  La relation est alors affichée avec le id OSM, soit dans ce cas-ci id=389536. 
 
 
-    **Solution 2 – (area:noGeocode) - Définition de zone géographique dans Overpass**    
+    **Solution 2 – (area:noGeocode) - Définition de zone géographique dans Overpass**   
     Calcul du Geocode-overpass en  additionnant les deux nombres 
           3600000000 
     +         389536  (id, relation Kisenso) 
